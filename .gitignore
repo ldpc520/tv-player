@@ -1,0 +1,97 @@
+# Built artifacts
+*.apk
+*.aar
+*.jar
+*.so
+# Keep shared libraries and local libs
+!app/libs/*.aar
+!app/src/main/jniLibs/**/*.so
+
+# Gradle files
+.gradle/
+build/
+/*/build/
+app/build/
+
+# Local configuration file (sdk path, etc.)
+local.properties
+
+# Log files
+*.log
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+.navigation/
+
+# Device/Emulator files
+captures/
+
+# Keystore files
+*.jks
+*.keystore
+
+# External / Decompiled / Scratch files in project root
+/DIYP.apk
+/jadx/
+/jadx.zip
+/jdk.zip
+/jre.zip
+/ku9.zip
+/ku9_unzip/
+/temp_*/
+/scratch/
+/新建文件夹/
+/apk_contents.txt
+/apk_files.txt
+/find_jni.py
+/find_jni2.py
+/get_jadx.py
+/generate_icons.py
+/javap_oninfo.txt
+/hbtv.html
+/test.m3u
+/test2.kt
+/test3.kt
+/test_decrypt.py
+/test_parser.kt
+/webview_jscode(1).js
+
+# Java/Kotlin compiled classes in source folder
+**/IjkListenerHelper*.class
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# 本地反编译 / 乱码备份目录 (不纳入版本控制)
+# ==========================================
+app/src/main/java_corrupted/
+
+# ==========================================
+# 根目录临时产物 (日志、分析脚本、反编译中间文件)
+# 只作用于项目根目录, 不影响 app/src 下的源码
+# ==========================================
+/logcat*
+/*.txt
+/*.py
+/*.js
+/*.php
+/*.html
+/*.zip
+/*.dex
+/*.sh
+/*.kt
+/*.java
+/*.json
+/*.class
+
+# 外部 APK / 反编译工作目录
+/ku9_apk/
+/temp_media3_sources/
+/新建文件夹 (2)/
+/cfr.jar
+/classes.dex
+/NativePlayerManager_decompiled.java
+/staged_main*.kt
