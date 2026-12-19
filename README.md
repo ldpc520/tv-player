@@ -3,7 +3,6 @@
 > 本项目基于 [sfee1212/moyutv](https://github.com/sfee1212/moyutv)（MIT 协议）修改，当前版本 **v1.2.8**。
 > 已移除全部点播功能：CatVod/TVBox 爬虫协议仅保留直播相关的 `playerContent` / `liveContent`，点播接口（`homeContent` / `homeVideoContent` / `categoryContent` / `searchContent` / `detailContent`）在协议层明确拒绝调用。直播功能（双引擎、TXT/M3U 订阅、EPG/回看、PHP/Python/JS 脚本源、代理、收藏等）完整保留。
 >
-> ⚠️ 二进制文件说明：`app/src/main/jniLibs/` 下的 `.so` 库（libmpv、libphp、P2P 等）无法通过本仓库的推送渠道上传，仓库中不含这些文件。自行编译前请从上游仓库 https://github.com/sfee1212/moyutv 下载 `app/src/main/jniLibs/` 目录放入对应位置（本项目只打包 `armeabi-v7a`）。
 
 ![](https://img.shields.io/badge/Platform-Android%20TV%20%2F%20Box-2e7d32?style=flat-square&logo=android)
 ![](https://img.shields.io/badge/API-21%2B-3ddc84?style=flat-square&logo=android)
