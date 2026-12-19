@@ -1,6 +1,6 @@
-# TV Player · 直播播放器
+# 电视 · 直播播放器
 
-> 本项目基于 [sfee1212/moyutv](https://github.com/sfee1212/moyutv)（MIT 协议）修改，当前版本 **v1.2.8**。
+> 本项目基于 [sfee1212/moyutv](https://github.com/sfee1212/moyutv)（MIT 协议）修改，当前版本 **v1.2.9**。
 > 已移除全部点播功能：CatVod/TVBox 爬虫协议仅保留直播相关的 `playerContent` / `liveContent`，点播接口（`homeContent` / `homeVideoContent` / `categoryContent` / `searchContent` / `detailContent`）在协议层明确拒绝调用。直播功能（双引擎、TXT/M3U 订阅、EPG/回看、PHP/Python/JS 脚本源、代理、收藏等）完整保留。
 >
 
